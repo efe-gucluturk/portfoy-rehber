@@ -7,6 +7,6 @@ SOC analisti adaylığı için hazırlanmış küçük güvenlik araçları ve b
 | [01-secim.md](01-secim.md) | Hangi 10 araç, neden bu 10 |
 | [calisma-notlari/](calisma-notlari/) | Her araç için: ne yapar, nasıl çalışır, sınırları, mülakat soruları |
 | [vaka-001/](vaka-001/) | Sentetik olay: araçlar zincir halinde kullanıldı, rapor yazıldı |
-| [03-yukleme-plani.md](03-yukleme-plani.md) | GitHub'a nasıl yüklenir (henüz yüklenmedi) |
+| [03-yukleme-plani.md](03-yukleme-plani.md) | GitHub'a nasıl yüklendi |
 
 Kural: kodu anlatamıyorsan portföye koyma.

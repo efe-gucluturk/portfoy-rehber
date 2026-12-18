@@ -1,6 +1,6 @@
-# Yükleme planı (henüz yüklenmedi)
+# Yükleme planı
 
-Bu bir plan; hiçbir şey GitHub'a gönderilmedi. Yükleme yalnızca senin açık onayınla yapılır.
+Bu plan uygulandı: 10 araç, bu rehber ve koleksiyon dizini GitHub'a yüklendi. Kalan araçlar yalnızca yerelde tutuluyor.
 
 ## Önerilen yapı
 
@@ -14,7 +14,7 @@ Bu bir plan; hiçbir şey GitHub'a gönderilmedi. Yükleme yalnızca senin açı
 - [ ] Commit yazarı gizlilik adresi (`...@users.noreply.github.com`), gerçek e-posta değil.
 - [ ] README'de gerçek kişi, kurum ya da hesap adı yok.
 - [ ] Testler geçiyor (`python -m unittest discover -s tests`).
-- [ ] Depo özel (private) başlatılır; kontrolden sonra istersen herkese açılır.
+- [x] Depolar önce özel başlatıldı; kontrolden sonra herkese açıldı.
 - [ ] Profilde "yapay zekâ destekli geliştirildi" bilgisini saklama; mülakatta "ne öğrendim, neyi değiştirdim" anlatabilmen yeterli.
 
 ## Mülakata hazırlık
