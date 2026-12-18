@@ -1,0 +1,68 @@
+zaman_utc,kaynak,olay
+2026-12-18 02:50:00,access.log,"192.0.2.112 - - [18/Dec/2026:02:50:00 +0000] ""GET / HTTP/1.1"" 200 512 ""-"" ""Mozilla/5.0"""
+2026-12-18 02:50:28,access.log,"192.0.2.109 - - [18/Dec/2026:02:50:28 +0000] ""GET /hakkimizda HTTP/1.1"" 200 512 ""-"" ""Mozilla/5.0"""
+2026-12-18 02:50:58,access.log,"192.0.2.106 - - [18/Dec/2026:02:50:58 +0000] ""GET /urunler HTTP/1.1"" 200 512 ""-"" ""Mozilla/5.0"""
+2026-12-18 02:51:26,access.log,"192.0.2.103 - - [18/Dec/2026:02:51:26 +0000] ""GET /iletisim HTTP/1.1"" 200 512 ""-"" ""Mozilla/5.0"""
+2026-12-18 02:51:58,access.log,"192.0.2.120 - - [18/Dec/2026:02:51:58 +0000] ""GET / HTTP/1.1"" 200 512 ""-"" ""Mozilla/5.0"""
+2026-12-18 02:52:28,access.log,"192.0.2.102 - - [18/Dec/2026:02:52:28 +0000] ""GET /urunler?sayfa=2 HTTP/1.1"" 200 512 ""-"" ""Mozilla/5.0"""
+2026-12-18 02:55:00,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:00 +0000] ""GET /urun?id=1%27%20OR%20%271%27%3D%271 HTTP/1.1"" 200 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:02,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:02 +0000] ""GET /urun?id=1%20UNION%20SELECT%20username,password%20FROM%20users-- HTTP/1.1"" 200 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:04,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:04 +0000] ""GET /ara?q=%3Cscript%3Ealert(1)%3C/script%3E HTTP/1.1"" 200 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:06,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:06 +0000] ""GET /../../../../etc/passwd HTTP/1.1"" 400 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:08,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:08 +0000] ""GET /.env HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:10,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:10 +0000] ""GET /.git/config HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:12,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:12 +0000] ""GET /wp-config.php.bak HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:14,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:14 +0000] ""GET /yonetim0.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:15,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:15 +0000] ""GET /yonetim1.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:16,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:16 +0000] ""GET /yonetim2.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:17,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:17 +0000] ""GET /yonetim3.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:18,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:18 +0000] ""GET /yonetim4.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:19,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:19 +0000] ""GET /yonetim5.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:20,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:20 +0000] ""GET /yonetim6.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:21,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:21 +0000] ""GET /yonetim7.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:22,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:22 +0000] ""GET /yonetim8.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:23,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:23 +0000] ""GET /yonetim9.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:24,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:24 +0000] ""GET /yonetim10.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:25,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:25 +0000] ""GET /yonetim11.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:26,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:26 +0000] ""GET /yonetim12.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:27,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:27 +0000] ""GET /yonetim13.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:28,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:28 +0000] ""GET /yonetim14.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:29,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:29 +0000] ""GET /yonetim15.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:30,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:30 +0000] ""GET /yonetim16.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:31,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:31 +0000] ""GET /yonetim17.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:32,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:32 +0000] ""GET /yonetim18.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:33,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:33 +0000] ""GET /yonetim19.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:34,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:34 +0000] ""GET /yonetim20.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:35,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:35 +0000] ""GET /yonetim21.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:36,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:36 +0000] ""GET /yonetim22.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:37,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:37 +0000] ""GET /yonetim23.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:38,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:38 +0000] ""GET /yonetim24.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:39,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:39 +0000] ""GET /yonetim25.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:40,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:40 +0000] ""GET /yonetim26.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:41,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:41 +0000] ""GET /yonetim27.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:42,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:42 +0000] ""GET /yonetim28.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 02:55:43,access.log,"203.0.113.9 - - [18/Dec/2026:02:55:43 +0000] ""GET /yonetim29.php HTTP/1.1"" 404 512 ""-"" ""sqlmap/1.7"""
+2026-12-18 03:01:00,auth.log,Dec 18 03:01:00 web01 sshd[2211]: Accepted publickey for efe from 192.0.2.77 port 50122 ssh2
+2026-12-18 03:02:10,auth.log,Dec 18 03:02:10 web01 sshd[2211]: Failed password for efe from 192.0.2.77 port 50130 ssh2
+2026-12-18 03:10:00,auth.log,Dec 18 03:10:00 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40000 ssh2
+2026-12-18 03:10:04,auth.log,Dec 18 03:10:04 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40001 ssh2
+2026-12-18 03:10:08,auth.log,Dec 18 03:10:08 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40002 ssh2
+2026-12-18 03:10:12,auth.log,Dec 18 03:10:12 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40003 ssh2
+2026-12-18 03:10:15,auth.log,Dec 18 03:10:15 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40004 ssh2
+2026-12-18 03:10:19,auth.log,Dec 18 03:10:19 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40005 ssh2
+2026-12-18 03:10:23,auth.log,Dec 18 03:10:23 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40006 ssh2
+2026-12-18 03:10:27,auth.log,Dec 18 03:10:27 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40007 ssh2
+2026-12-18 03:10:29,auth.log,Dec 18 03:10:29 web01 sshd[2211]: Failed password for root from 198.51.100.7 port 40008 ssh2
+2026-12-18 03:10:32,auth.log,Dec 18 03:10:32 web01 sshd[2211]: Failed password for invalid user admin from 198.51.100.7 port 41000 ssh2
+2026-12-18 03:10:35,auth.log,Dec 18 03:10:35 web01 sshd[2211]: Failed password for invalid user test from 198.51.100.7 port 41000 ssh2
+2026-12-18 03:10:38,auth.log,Dec 18 03:10:38 web01 sshd[2211]: Failed password for invalid user oracle from 198.51.100.7 port 41000 ssh2
+2026-12-18 03:10:41,auth.log,Dec 18 03:10:41 web01 sshd[2211]: Failed password for invalid user ubuntu from 198.51.100.7 port 41000 ssh2
+2026-12-18 03:10:44,auth.log,Dec 18 03:10:44 web01 sshd[2211]: Failed password for invalid user postgres from 198.51.100.7 port 41000 ssh2
+2026-12-18 03:10:47,auth.log,Dec 18 03:10:47 web01 sshd[2211]: Failed password for invalid user ftpuser from 198.51.100.7 port 41000 ssh2
+2026-12-18 03:10:50,auth.log,Dec 18 03:10:50 web01 sshd[2211]: Failed password for deploy from 198.51.100.7 port 42000 ssh2
+2026-12-18 03:10:53,auth.log,Dec 18 03:10:53 web01 sshd[2211]: Failed password for deploy from 198.51.100.7 port 42001 ssh2
+2026-12-18 03:10:56,auth.log,Dec 18 03:10:56 web01 sshd[2211]: Failed password for deploy from 198.51.100.7 port 42002 ssh2
+2026-12-18 03:10:59,auth.log,Dec 18 03:10:59 web01 sshd[2211]: Failed password for deploy from 198.51.100.7 port 42003 ssh2
+2026-12-18 03:11:02,auth.log,Dec 18 03:11:02 web01 sshd[2211]: Failed password for deploy from 198.51.100.7 port 42004 ssh2
+2026-12-18 03:11:05,auth.log,Dec 18 03:11:05 web01 sshd[2211]: Failed password for deploy from 198.51.100.7 port 42005 ssh2
+2026-12-18 03:11:28,auth.log,Dec 18 03:11:28 web01 sshd[2211]: Accepted password for deploy from 198.51.100.7 port 42010 ssh2

@@ -1,0 +1,52 @@
+{
+  "baslik": "web01: SSH kaba kuvvet sonrası ele geçirme ve olası C2 beacon (SENTETİK EĞİTİM VAKASI)",
+  "id": "VAKA-001",
+  "seviye": "yuksek",
+  "durum": "inceleniyor",
+  "tespit_zamani": "2026-12-18 03:11 (UTC)",
+  "raporlayan": "Analist (eğitim)",
+  "ozet": "Bu vaka tamamen sentetiktir; veriler uret.py ile üretilmiştir ve IP'ler belge amaçlı aralıklardandır. Kurgu: web01 sunucusuna 198.51.100.7 adresinden SSH kaba kuvvet ve parola püskürtme yapıldı, ardından 'deploy' hesabıyla giriş yapıldı. Girişten yaklaşık 6 dakika sonra sunucudan 203.0.113.50 adresine dakikada bir düzenli bağlantı başladı (beacon şüphesi). Ayrıca 25 dakika önce 203.0.113.9 adresinden sqlmap ile web taraması ve SQL injection denemesi görüldü; bu isteklerin bir kısmı 200 yanıtı almıştır.",
+  "etkilenenler": [
+    "web01 (192.0.2.10)",
+    "deploy hesabı"
+  ],
+  "zaman_cizelgesi": [
+    {
+      "zaman": "2026-12-18 02:55",
+      "olay": "203.0.113.9: sqlmap ile SQLi, XSS, dizin gezme ve hassas dosya (.env, .git) denemeleri; 30 adet 404 (yol tarama)"
+    },
+    {
+      "zaman": "2026-12-18 03:10",
+      "olay": "198.51.100.7: root hesabına 9 başarısız SSH denemesi, sonra 6 farklı kullanıcıya püskürtme"
+    },
+    {
+      "zaman": "2026-12-18 03:10-03:11",
+      "olay": "198.51.100.7: deploy hesabına 6 başarısız deneme"
+    },
+    {
+      "zaman": "2026-12-18 03:11",
+      "olay": "198.51.100.7: deploy hesabıyla BAŞARILI giriş (olası ele geçirme)"
+    },
+    {
+      "zaman": "2026-12-18 03:17",
+      "olay": "web01 -> 203.0.113.50: dakikada bir düzenli bağlantı başladı (14 olay, sapma katsayısı 0.011)"
+    }
+  ],
+  "iocler": [
+    "198.51.100.7",
+    "203.0.113.9",
+    "203.0.113.50",
+    "hxxp://203[.]0[.]113[.]50/gate[.]php"
+  ],
+  "alinan_aksiyonlar": [
+    "(Kurgu) deploy hesabı kilitlenmeli ve oturumları sonlandırılmalı",
+    "(Kurgu) 203.0.113.50 çıkış trafiği güvenlik duvarında engellenmeli"
+  ],
+  "oneriler": [
+    "SSH için parola girişini kapat, yalnızca anahtar kullan",
+    "deploy hesabının parolasını ve anahtarlarını yenile, hesabın başka yerde kullanımını incele",
+    "Başarılı SQLi yanıtları (200) için uygulama ve veritabanı kaydını incele",
+    "fail2ban benzeri bir engelleme ve SSH için kaynak IP kısıtı ekle",
+    "web01 üzerinde kalıcılık (cron, ssh anahtarı, yeni hesap) kontrolü yap"
+  ]
+}

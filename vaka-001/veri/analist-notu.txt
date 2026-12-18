@@ -1,0 +1,4 @@
+03:25 civarı web01 sunucusundan hxxp://203[.]0[.]113[.]50/gate.php adresine düzenli çıkış bağlantısı görüldü.
+SSH girişi 198[.]51[.]100[.]7 adresinden yapıldı; web taraması 203[.]0[.]113[.]9 adresinden geldi.
+İlgili alan adı: yonetim-panel[.]example, bildirim: soc(at)example[.]com
+Şüpheli dosya özeti (SHA256, sentetik): abababababababababababababababababababababababababababababababab

@@ -1,0 +1,31 @@
+$ authwatch
+24 olay okundu.
+[COMPROMISE ] 198.51.100.7 adet=21 18 Dec 03:10:00 -> 03:11:28 kullanıcı=deploy
+[BRUTE-FORCE] 198.51.100.7 adet=21 18 Dec 03:10:00 -> 03:11:05
+[SPRAY      ] 198.51.100.7 adet=8 18 Dec 03:10:00 -> 03:11:05
+[çıkış=1]
+
+$ web-saldiri
+43 istek okundu.
+203.0.113.9: saldiri-aracix37, hassas-dosyax3, sqlix2, xssx1, traversalx1, yol-taramax1  <-- 2xx yanıt var, BAŞARILI OLMUŞ OLABİLİR
+    [sqli] 200 /urun?id=1%27%20OR%20%271%27%3D%271
+    [saldiri-araci] 200 sqlmap/1.7
+    [sqli] 200 /urun?id=1%20UNION%20SELECT%20username,password%20FROM%20users--
+[çıkış=1]
+
+$ beaconing-bak
+[YÜKSEK] genel: Çok düzenli iletişim (beacon şüphesi) 192.0.2.10 -> 203.0.113.50: 14 olay, ortalama aralık 60.2s, sapma katsayısı 0.011
+1 bulgu.
+[çıkış=1]
+
+$ iocayikla
+== url (1)
+  hxxp://203[.]0[.]113[.]50/gate[.]php
+== email (1)
+  soc[@]example[.]com
+== sha256 (1)
+  abababababababababababababababababababababababababababababababab
+== domain (1)
+  example[.]com
+[çıkış=0]
+
